@@ -1,6 +1,6 @@
 cask "conch" do
-  version "1.1.0"
-  sha256 "68d724fcdb9d842a6e6e4790654017c0abf62e78f4f14d3005e26b712445ce47"
+  version "1.2.0"
+  sha256 "773f556dd92450c48ba2310e5bfa4d8e4a21471a1fd32c9bbc6f329416f26248"
 
   url "https://github.com/Verzional/conch/releases/download/v#{version}/Conch.dmg"
   name "Conch"
